@@ -6,7 +6,7 @@ def g(s, N=10000):
         if all(check(s[i::k]) for i in range(k)):
             return k
 
-lines = [x.strip() for x in open('input.txt').readlines()]
+lines = open('input.txt').read().splitlines()
 
 print( sum([g(s) for s in lines]) )
 
